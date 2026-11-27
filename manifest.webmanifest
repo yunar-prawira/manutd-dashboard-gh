@@ -1,0 +1,22 @@
+{
+  "name": "Manchester United Dashboard",
+  "short_name": "MU Dashboard",
+  "description": "Manchester United matchday dashboard: next match, prediction model, tables, fixtures.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0d0f",
+  "theme_color": "#DA291C",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png"
+    }
+  ]
+}
